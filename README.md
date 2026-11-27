@@ -10,7 +10,7 @@
 # 🚀 About Me
 
 - 💼 Open to Work as a **Backend / Full Stack Developer**
-- 👨‍💻 1.5+ Years of Experience in Backend Development
+- 👨‍💻 2.5+ Years of Experience in Backend Development
 - 💬 Ask me about **C#, ASP.NET Core, Web API, PostgreSQL, MongoDB**
 - 🎮 Interested in **VR/AR and Game Development**
 ---
