@@ -1,11 +1,10 @@
 <h1 align="center">Hi 👋, I'm Srinithinganesh</h1>
+
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=512BD4&center=true&vCenter=true&width=520&lines=Backend+Software+Engineer;C%23+%7C+ASP.NET+Core+%7C+Web+API;Building+scalable+RESTful+services" alt="Typing SVG" />
   </a>
 </p>
-
----
 
 ## 🚀 About Me
 
